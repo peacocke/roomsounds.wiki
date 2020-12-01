@@ -1,9 +1,9 @@
 # The Basic 'Get to knows'
 ## What is Github anyways?
-Github, and its partner git, are version control and code sharing tools. In a very boiled down sense, it is the same as Google Drive where files are uploaded to 'the cloud' and can then be accessed anywhere.
+Github, and its partner Git, are version control and code sharing tools. In a very boiled down sense, it is the same as Google Drive where files are uploaded to 'the cloud' and can then be accessed anywhere.
 ## So why should I use Github?
 Many companies and universities do, so learning it now gives you an extra bit on your CV that others don't have. But in terms of practicality, its designed around programs and programmers. Many systems and algorithms in Github are there to help, like being able to make branches or comment on issues directly rather than in a separate Google Doc. When you Github ideally, EVERYTHING will be in Github.
-## Its partner git? What's the difference?
+## 'Its partner Git'? What's the difference?
 Github is the website you are looking at right now. You cannot directly upload files into Github, but comments can be made relating to the various trails and tribulations of programming, like documenting issues and testing. When you go to code, this website should always be open and ready. Git is a program that controls versions in your program. Added in a new function? Git can file away a new version with comments you make. As well as being version control, it will upload ALL versions of your program onto Github. Think of git as the crafting table that edits your stuff, and Github your double chest that stores what you have crafted.
 # Set up your Github page
 ## Your Github account
@@ -14,7 +14,7 @@ When you open [github](https://github.com), the first thing you should see is th
 Choose your favourite username, password, but use your school email
 Verify your a human, you are human... right? and go through the survey. Once you activate your email, you have access to Github!
 ## Making a repository
-A repository (repo) is what holds all of your work. Your program, documentation, testing will all be in here. Your repository is your project. If Mr. Walker has added you to the [OTCDT Github Page](https://github.com/OTCDT), then a repository should be automatically created for you whenever he makes a new assignment. This is the repository that your work should be on. To get this repository onto your computer, you'll need to use git.
+A repository (repo) is what holds all of your work. Your program, documentation, testing will all be in here. Your repository is your project. If Mr. Walker has added you to the [OTCDT Github Page](https://github.com/OTCDT), then a repository should be automatically created for you whenever he makes a new assignment. This is the repository that your work should be on. To get this repository onto your computer, you'll need to use Git.
 
 Right click wherever you want your repository folder in. It will automatically create a folder with the repository name so avoid (myrepo/myrepo) instead make a folder (DISC) and in that folder right click. Now look for Git Bash here:
 
