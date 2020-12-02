@@ -1,0 +1,4 @@
+# Research
+The music player I personally use is Musicolet. It can sort playlists based on tags and keep track of multiple queues at once. Other players like Youtube Music and Spotify are cloud based so can access almost any popular artist easily online. I'm also a big fan of visualizers, so a visual style that implements this would be fantastic.
+
+[Redpepper](https://ideas.redpepper.land/doorjam-47f1a5bce2fd#.rrmybgnco) has a very similar project to what I want to do, but is no longer supported and stuck to Spotify. Various forum posts on [Rasberry Pi's website](https://www.raspberrypi.org/forums/viewtopic.php?t=187468) ask for similar things as well. Other DIY websites have what a I want, but with more complications like [Make Use Of](https://www.makeuseof.com/tag/play-theme-tune-enter-room-raspberry-pi/). A combination of these different features would make my ideal program.
