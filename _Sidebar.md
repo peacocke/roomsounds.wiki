@@ -5,3 +5,4 @@
 [Project Management](Project-Management)
 
 ### Project Proposal
+[Inquiry Focus](Inquiry-Focus)
