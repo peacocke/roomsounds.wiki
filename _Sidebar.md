@@ -1,13 +1,12 @@
 [Home](home)
 ### How to use Github
-[Getting Started](Getting-Started-With-Github)
-
-[Project Management](Project-Management)
+* [Getting Started](Getting-Started-With-Github)
+* [Project Management](Project-Management)
 
 ### Project Proposal
-[Inquiry Focus](Inquiry-Focus)
-[Research](Research)
-[Analysis of Research](Analysis)
-[Proposal](Proposal)
-[Risks and Mitigation](Risks-Mitigation)
-[Future Opportunities](Future-Opportunities)
+* [Inquiry Focus](Inquiry-Focus)
+* [Research](Research)
+*[Analysis of Research](Analysis)
+*[Proposal](Proposal)
+*[Risks and Mitigation](Risks-Mitigation)
+*[Future Opportunities](Future-Opportunities)
