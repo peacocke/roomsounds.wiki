@@ -6,3 +6,8 @@
 
 ### Project Proposal
 [Inquiry Focus](Inquiry-Focus)
+[Research](Research)
+[Analysis of Research](Analysis)
+[Proposal](Proposal)
+[Risks and Mitigation](Risks-Mitigation)
+[Future Opportunities](Future-Opportunities)
