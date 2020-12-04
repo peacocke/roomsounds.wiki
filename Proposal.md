@@ -26,7 +26,6 @@ Always on PC    | This should be a light weight PC that lets the user leave it o
 Clock, Weather  | Being able to check against accurate clock and weather data means being able to use this information for tags
 
 Door activity   | Bedrooms tend to be single door, so entering that door means leaving the same door, so can be used to tell when someone is inside
-A second switch like IR could also be used to tell whether the user is entering or leaving their room too
 
 Music Modules   | Certain libraries feature music playing capabilities, so taking advantage of those features will make these easier
 
