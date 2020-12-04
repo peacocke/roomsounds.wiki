@@ -8,5 +8,5 @@
 * [Research](Research)
 * [Analysis of Research](Analysis)
 * [Proposal](Proposal)
-* [Risks and Mitigation](Risks-Mitigation)
+* [Risk Mitigation and Implications](Risk-Mitigation-and-Implications)
 * [Future Opportunities](Future-Opportunities)
