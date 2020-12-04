@@ -10,3 +10,4 @@
 * [Proposal](Proposal)
 * [Risk Mitigation and Implications](Risk-Mitigation-and-Implications)
 * [Future Opportunities](Future-Opportunities)
+* [Strengths and Weaknesses](Strengths-and-Weaknesses)
