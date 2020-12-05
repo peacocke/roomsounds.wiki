@@ -13,3 +13,6 @@
 * [Strengths and Weaknesses](Strengths-and-Weaknesses)
 # Program Development
 * [Algorithm](Algorithm)
+* [Music Player](Music-Player)
+* [Playlist Creation](Playlist-Creation)
+* [Room Detection](Room-Detection)
