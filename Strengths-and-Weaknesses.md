@@ -1,0 +1,2 @@
+## What is good about my proposal, what is the weakest?
+The strengths of my proposal is are detailed and specific requirement and specifications. This lets my scope stay limited and realistic to the time frame that I have given myself. I have stated each section of the project and how I want each part of these to be solved. Alternatively, I did not spend much time on the end user of this program. This is because I will most likely be the only user of my program, so did make time for research who else could also make use of a program like this.
